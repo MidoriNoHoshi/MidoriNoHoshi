@@ -1,6 +1,5 @@
 - @MidoriNoHoshi🌱
-- I want to do cool things.
-- イケメンになりたい。はい。。。恥ずかしいね〜。
+akitatsuyama.vercel.app
 
 <!---
 MidoriNoHoshi/MidoriNoHoshi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
